@@ -1,0 +1,72 @@
+[
+  {
+    "id": "NET-001",
+    "hostname": "Mikrotik-CCR-Core",
+    "mac_address": "E4:8D:8C:12:34:56",
+    "ip_address": "192.168.1.1",
+    "interface": "ether1-wan",
+    "bandwidth_usage": "850 Mbps",
+    "status": "active",
+    "uptime": "15d 04h 22m"
+  },
+  {
+    "id": "NET-002",
+    "hostname": "OLT-ZTE-Lab",
+    "mac_address": "A1:B2:C3:D4:E5:F6",
+    "ip_address": "192.168.1.2",
+    "interface": "sfp-sfpplus1",
+    "bandwidth_usage": "2.4 Gbps",
+    "status": "active",
+    "uptime": "32d 12h 05m"
+  },
+  {
+    "id": "NET-003",
+    "hostname": "Switch-Managed-L2",
+    "mac_address": "00:15:5D:01:20:11",
+    "ip_address": "192.168.1.10",
+    "interface": "bridge-local",
+    "bandwidth_usage": "45 Mbps",
+    "status": "warning",
+    "uptime": "02d 18h 45m"
+  },
+  {
+    "id": "NET-004",
+    "hostname": "Server-Dapodik",
+    "mac_address": "BC:EE:7B:88:99:AA",
+    "ip_address": "192.168.1.100",
+    "interface": "vlan-10-srv",
+    "bandwidth_usage": "12 Mbps",
+    "status": "active",
+    "uptime": "120d 05h 10m"
+  },
+  {
+    "id": "NET-005",
+    "hostname": "AP-Ruang-Guru",
+    "mac_address": "60:45:BD:AF:33:44",
+    "ip_address": "192.168.1.5",
+    "interface": "wlan1",
+    "bandwidth_usage": "28 Mbps",
+    "status": "active",
+    "uptime": "05d 01h 12m"
+  },
+  {
+    "id": "NET-006",
+    "hostname": "PC-Lab-TKJ-01",
+    "mac_address": "D4:C1:9E:22:11:00",
+    "ip_address": "172.16.10.15",
+    "interface": "ether2-lab",
+    "bandwidth_usage": "5 Mbps",
+    "status": "inactive",
+    "uptime": "00d 00h 00m"
+  },
+  {
+    "id": "NET-007",
+    "hostname": "Unidentified-Mobile",
+    "mac_address": "F2:A3:B4:C5:D6:E7",
+    "ip_address": "172.16.20.88",
+    "interface": "wlan-guest",
+    "bandwidth_usage": "0 Mbps",
+    "status": "blocked",
+    "uptime": "n/a"
+  }
+]
